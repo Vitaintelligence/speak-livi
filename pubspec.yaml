@@ -1,0 +1,26 @@
+name: livi_showcase
+description: "LIVI hackathon edition: three screens of the LIVI language-friend app, with scripted data."
+publish_to: 'none'
+version: 1.0.0
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/rin_still.png
+    - assets/friends/
+  fonts:
+    - family: CaveatBrush
+      fonts:
+        - asset: assets/fonts/CaveatBrush-Regular.ttf
