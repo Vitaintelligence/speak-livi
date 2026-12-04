@@ -19,8 +19,9 @@ You may not, without prior written permission from the copyright holder:
     Camille, Haru and Yeon) or artwork for any purpose;
   - use any part of it to train or fine-tune a machine learning model.
 
-Rights that GitHub's Terms of Service give other users of public repositories
-(viewing and forking within GitHub) are not extended by this license.
+GitHub's Terms of Service let other GitHub users view and fork public
+repositories. This license grants no rights beyond those and the evaluation use
+described above.
 
 Third-party material keeps its own license: the Caveat Brush font is under the
 SIL Open Font License (assets/fonts/CaveatBrush-OFL.txt), and Flutter is under
