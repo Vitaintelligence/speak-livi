@@ -11,13 +11,29 @@ Tap any word to see what it means, keep it, and come back to review it.
 
 **[speaklivi.com](https://speaklivi.com)** · **[Try the live web app](https://app.speaklivi.com)** · Ages 16+
 
-<img src="docs/friends.png" alt="Choosing a friend" width="250">&nbsp;
-<img src="docs/chat.png" alt="Tapping a word in a chat" width="250">&nbsp;
-<img src="docs/words.png" alt="Reviewing saved words" width="250">
+<a href="https://speaklivi.com"><img src="docs/live/website.png" alt="The speaklivi.com home page" width="820"></a>
 
 </div>
 
 ---
+
+## See LIVI
+
+Screens from the live product: [app.speaklivi.com](https://app.speaklivi.com) and [speaklivi.com](https://speaklivi.com).
+
+<div align="center">
+
+<img src="docs/live/app-welcome.png" alt="Welcome screen" width="240">&nbsp;
+<img src="docs/live/app-cities.png" alt="Friends in every city" width="240">&nbsp;
+<img src="docs/live/app-home.png" alt="Home screen" width="240">
+
+<img src="docs/live/app-tap-word.png" alt="Tapping a word in a chat" width="240">&nbsp;
+<img src="docs/live/app-learn.png" alt="Key phrase and grammar tip from a chat" width="240">&nbsp;
+<img src="docs/live/app-progress.png" alt="Language progress screen" width="240">
+
+<img src="docs/live/website-friends.png" alt="Postcards from the four friends on speaklivi.com" width="240">
+
+</div>
 
 ## Why LIVI
 
@@ -52,6 +68,12 @@ This is the **showcase edition**: a small, separate Flutter app with three scree
 - **Friends**: pick who you want to talk to.
 - **Chat**: a sample chat with Mateo, with tappable words and a "Learn this" card.
 - **Words**: flip through what you saved.
+
+<div align="center">
+<img src="docs/friends.png" alt="Showcase: friends" width="220">&nbsp;
+<img src="docs/chat.png" alt="Showcase: tapping a word" width="220">&nbsp;
+<img src="docs/words.png" alt="Showcase: saved words" width="220">
+</div>
 
 Everything here runs on **scripted sample data**. There is no server, account or AI model in this repository. The production app and its source code are private; try the real thing at [app.speaklivi.com](https://app.speaklivi.com).
 
